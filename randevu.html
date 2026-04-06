@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Clinic - Randevu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Nova Clinic</h1>
+        <p>Profesyonel Online Randevu Sistemi</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="randevu.html">Randevu</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Randevu Oluştur</h2>
+            <p>
+                Aşağıdaki formu eksiksiz şekilde doldurarak kolayca randevu talebinde bulunabilirsiniz. Ekibimiz başvurunuzu değerlendirdikten sonra sizinle iletişime geçecektir.
+            </p>
+            <p>
+                Lütfen bilgilerinizi doğru ve eksiksiz giriniz. Böylece size daha hızlı dönüş yapılabilir.
+            </p>
+        </section>
+
+        <section>
+            <h2>Randevu Formu</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Kişisel Bilgiler</legend>
+
+                    <div>
+                        <label for="ad">Ad</label>
+                        <input type="text" id="ad" name="ad" required>
+                    </div>
+
+                    <div>
+                        <label for="soyad">Soyad</label>
+                        <input type="text" id="soyad" name="soyad" required>
+                    </div>
+
+                    <div>
+                        <label for="dogum-tarihi">Doğum Tarihi</label>
+                        <input type="date" id="dogum-tarihi" name="dogum-tarihi">
+                    </div>
+
+                    <div>
+                        <label for="cinsiyet">Cinsiyet</label>
+                        <select id="cinsiyet" name="cinsiyet">
+                        <option value="">Seçiniz</option>
+                        <option value="kadin">Kadın</option>
+                        <option value="erkek">Erkek</option>
+                        <option value="belirtmek-istemiyorum">Belirtmek istemiyorum</option>
+                    </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>İletişim Bilgileri</legend>
+
+                    <div>
+                        <label for="telefon">Telefon Numarası</label>
+                        <input type="tel" id="telefon" name="telefon" required>
+                    </div>
+
+                    <div>
+                        <label for="eposta">E-posta Adresi</label>
+                        <input type="email" id="eposta" name="eposta" required>
+                    </div>
+
+                    <div>
+                        <label for="adres">Adres</label>
+                        <textarea id="adres" name="adres" rows="4" cols="50"></textarea>
+                    </div>
+
+                    <div>
+                        <label for="sehir">Şehir</label>
+                        <input type="text" id="sehir" name="sehir">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Randevu Detayları</legend>
+
+                    <div>
+                        <label for="hizmet">Hizmet Seçiniz</label>
+                        <select id="hizmet" name="hizmet" required>
+                        <option value="">Bir hizmet seçiniz</option>
+                        <option value="genel-muayene">Genel Muayene</option>
+                        <option value="dis-kontrolu">Diş Kontrolü</option>
+                        <option value="cilt-bakimi">Cilt Bakımı</option>
+                        <option value="psikolojik-danismanlik">Psikolojik Danışmanlık</option>
+                        <option value="beslenme-danismanligi">Beslenme Danışmanlığı</option>
+                        <option value="online-danismanlik">Online Danışmanlık</option>
+                    </select>
+                    </div>
+
+                    <div>
+                        <label for="uzman">Uzman Seçiniz</label>
+                        <select id="uzman" name="uzman">
+                        <option value="">Bir uzman seçiniz</option>
+                        <option value="dr-elif-yilmaz">Dr. Elif Yılmaz</option>
+                        <option value="dr-mehmet-kara">Dr. Mehmet Kara</option>
+                        <option value="uzm-ayse-demir">Uzm. Ayşe Demir</option>
+                        <option value="ilk-musait-uzman">İlk müsait uzman</option>
+                    </select>
+                    </div>
+
+                    <div>
+                        <label for="randevu-tarihi">Randevu Tarihi</label>
+                        <input type="date" id="randevu-tarihi" name="randevu-tarihi" required>
+                    </div>
+
+                    <div>
+                        <label for="randevu-saati">Randevu Saati</label>
+                        <input type="time" id="randevu-saati" name="randevu-saati" required>
+                    </div>
+
+                    <div>
+                        <label for="randevu-turu">Randevu Türü</label>
+                        <select id="randevu-turu" name="randevu-turu">
+                        <option value="">Seçiniz</option>
+                        <option value="yuz-yuze">Yüz Yüze</option>
+                        <option value="online">Online</option>
+                    </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Ek Bilgiler</legend>
+
+                    <div>
+                        <label for="sikayet">Şikayet / Açıklama</label>
+                        <textarea id="sikayet" name="sikayet" rows="6" cols="60"></textarea>
+                    </div>
+
+                    <div>
+                        <label for="onceki-randevu">Daha Önce Randevu Aldınız mı?</label>
+                        <select id="onceki-randevu" name="onceki-randevu">
+                        <option value="">Seçiniz</option>
+                        <option value="evet">Evet</option>
+                        <option value="hayir">Hayır</option>
+                    </select>
+                    </div>
+
+                    <div>
+                        <label for="iletisim-tercihi">Tercih Ettiğiniz İletişim Yöntemi</label>
+                        <select id="iletisim-tercihi" name="iletisim-tercihi">
+                        <option value="">Seçiniz</option>
+                        <option value="telefon">Telefon</option>
+                        <option value="eposta">E-posta</option>
+                        <option value="sms">SMS</option>
+                    </select>
+                    </div>
+
+                    <div>
+                        <label for="sigorta">Sigorta Bilgisi</label>
+                        <input type="text" id="sigorta" name="sigorta">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Onay ve Tercihler</legend>
+
+                    <div>
+                        <input type="checkbox" id="kvkk" name="kvkk" required>
+                        <label for="kvkk">Kişisel verilerimin işlenmesini kabul ediyorum.</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="kurallar" name="kurallar" required>
+                        <label for="kurallar">Randevu kurallarını okudum ve kabul ediyorum.</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="kampanya" name="kampanya">
+                        <label for="kampanya">Kampanya ve duyurular hakkında bilgilendirilmek istiyorum.</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <button type="submit">Randevu Talebi Gönder</button>
+                    <button type="reset">Formu Temizle</button>
+                </div>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Randevu Kuralları</h2>
+            <ul>
+                <li>Randevu saatinden en az 15 dakika önce hazır bulunmanız önerilir.</li>
+                <li>İptal veya değişiklik taleplerinizi önceden bildirmeniz gerekmektedir.</li>
+                <li>Eksik veya yanlış bilgi verilmesi durumunda işlem süreci uzayabilir.</li>
+                <li>Online görüşmeler için internet bağlantınızın hazır olması önerilir.</li>
+                <li>Gerekli görülen durumlarda ek bilgi talep edilebilir.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Randevu Süreci Nasıl İşler?</h2>
+            <ol>
+                <li>Formu doldurup gönderirsiniz.</li>
+                <li>Ekibimiz bilgilerinizi inceler.</li>
+                <li>Size telefon veya e-posta ile geri dönüş yapılır.</li>
+                <li>Randevu saatiniz kesinleştirilir.</li>
+                <li>Belirlenen tarihte görüşme gerçekleştirilir.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Sık Sorulan Sorular</h2>
+
+            <details>
+                <summary>Randevu onayı ne kadar sürede gelir?</summary>
+                <p>
+                    Yoğunluğa bağlı olarak ekibimiz en kısa sürede sizinle iletişime geçer.
+                </p>
+            </details>
+
+            <details>
+                <summary>Online randevu seçebilir miyim?</summary>
+                <p>
+                    Evet, uygun hizmetlerde online randevu türünü seçebilirsiniz.
+                </p>
+            </details>
+
+            <details>
+                <summary>Uzman seçimi zorunlu mu?</summary>
+                <p>
+                    Hayır, isterseniz ilk müsait uzman seçeneğini işaretleyebilirsiniz.
+                </p>
+            </details>
+
+            <details>
+                <summary>Randevu tarihini daha sonra değiştirebilir miyim?</summary>
+                <p>
+                    Evet, iletişim sayfası üzerinden bizimle bağlantıya geçerek değişiklik talebi oluşturabilirsiniz.
+                </p>
+            </details>
+        </section>
+
+        <section>
+            <h2>İletişim Bilgileri</h2>
+            <p>Telefon: +90 555 123 45 67</p>
+            <p>E-posta: info@novaclinic.com</p>
+            <p>Adres: Ankara, Türkiye</p>
+            <a href="iletisim.html">İletişim Sayfasına Git</a>
+        </section>
+
+        <section>
+            <h2>Diğer Sayfalar</h2>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>© 2026 Nova Clinic - Tüm hakları saklıdır.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="randevu.html">Randevu</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

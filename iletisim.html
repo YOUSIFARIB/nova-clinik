@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Clinic - İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Nova Clinic</h1>
+        <p>Bizimle İletişime Geçin</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="randevu.html">Randevu</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>İletişim Sayfası</h2>
+            <p>
+                Nova Clinic ile iletişime geçmek için aşağıdaki bilgileri kullanabilirsiniz. Randevu talepleri, genel sorular, destek istekleri ve iş birliği konuları için bizimle bağlantı kurabilirsiniz.
+            </p>
+            <p>
+                Size daha hızlı yardımcı olabilmemiz için iletişim formunu eksiksiz doldurmanız önerilir.
+            </p>
+        </section>
+
+        <section>
+            <h2>İletişim Bilgilerimiz</h2>
+
+            <article>
+                <h3>Telefon</h3>
+                <p>+90 555 123 45 67</p>
+                <p>Hafta içi 08:00 - 20:00 saatleri arasında ulaşabilirsiniz.</p>
+            </article>
+
+            <article>
+                <h3>E-posta</h3>
+                <p>info@novaclinic.com</p>
+                <p>Destek ve genel bilgilendirme için e-posta gönderebilirsiniz.</p>
+            </article>
+
+            <article>
+                <h3>Adres</h3>
+                <p>Ankara, Türkiye</p>
+                <p>Merkez ofisimiz ve hizmet noktamız bu adreste bulunmaktadır.</p>
+            </article>
+
+            <article>
+                <h3>Çalışma Saatleri</h3>
+                <p>Pazartesi - Cuma: 08:00 - 20:00</p>
+                <p>Cumartesi: 09:00 - 16:00</p>
+                <p>Pazar: Kapalı</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>İletişim Formu</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Kişisel Bilgiler</legend>
+
+                    <div>
+                        <label for="ad">Ad</label>
+                        <input type="text" id="ad" name="ad" required>
+                    </div>
+
+                    <div>
+                        <label for="soyad">Soyad</label>
+                        <input type="text" id="soyad" name="soyad" required>
+                    </div>
+
+                    <div>
+                        <label for="telefon">Telefon</label>
+                        <input type="tel" id="telefon" name="telefon">
+                    </div>
+
+                    <div>
+                        <label for="eposta">E-posta</label>
+                        <input type="email" id="eposta" name="eposta" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Mesaj Detayları</legend>
+
+                    <div>
+                        <label for="konu">Konu</label>
+                        <input type="text" id="konu" name="konu" required>
+                    </div>
+
+                    <div>
+                        <label for="kategori">Kategori</label>
+                        <select id="kategori" name="kategori">
+                        <option value="">Seçiniz</option>
+                        <option value="genel-bilgi">Genel Bilgi</option>
+                        <option value="randevu-destegi">Randevu Desteği</option>
+                        <option value="hizmet-bilgisi">Hizmet Bilgisi</option>
+                        <option value="teknik-destek">Teknik Destek</option>
+                        <option value="sikayet-oneri">Şikayet / Öneri</option>
+                        <option value="is-birligi">İş Birliği</option>
+                    </select>
+                    </div>
+
+                    <div>
+                        <label for="mesaj">Mesajınız</label>
+                        <textarea id="mesaj" name="mesaj" rows="8" cols="60" required></textarea>
+                    </div>
+
+                    <div>
+                        <label for="geri-donus">Tercih Edilen Geri Dönüş Yöntemi</label>
+                        <select id="geri-donus" name="geri-donus">
+                        <option value="">Seçiniz</option>
+                        <option value="telefon">Telefon</option>
+                        <option value="eposta">E-posta</option>
+                        <option value="sms">SMS</option>
+                    </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Onay</legend>
+
+                    <div>
+                        <input type="checkbox" id="kvkk" name="kvkk" required>
+                        <label for="kvkk">Kişisel verilerimin işlenmesini kabul ediyorum.</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="bilgilendirme" name="bilgilendirme">
+                        <label for="bilgilendirme">Duyuru ve bilgilendirme mesajları almak istiyorum.</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <button type="submit">Mesajı Gönder</button>
+                    <button type="reset">Formu Temizle</button>
+                </div>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Hızlı İletişim Seçenekleri</h2>
+            <ul>
+                <li>Telefon ile hızlı destek alabilirsiniz.</li>
+                <li>E-posta ile detaylı bilgi talebinde bulunabilirsiniz.</li>
+                <li>Randevu işlemleri için randevu sayfasını kullanabilirsiniz.</li>
+                <li>Uzmanlarımızı incelemek için doktorlar sayfasına geçebilirsiniz.</li>
+                <li>Hizmet detayları için hizmetler sayfasını ziyaret edebilirsiniz.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Sık Sorulan Sorular</h2>
+
+            <details>
+                <summary>Ne kadar sürede geri dönüş yapılır?</summary>
+                <p>
+                    Yoğunluk durumuna bağlı olarak en kısa sürede tarafınıza dönüş yapılır.
+                </p>
+            </details>
+
+            <details>
+                <summary>Randevu değişikliği için bu sayfa kullanılabilir mi?</summary>
+                <p>
+                    Evet, iletişim formu üzerinden randevu değişikliği talebinizi iletebilirsiniz.
+                </p>
+            </details>
+
+            <details>
+                <summary>İş birliği teklifi gönderebilir miyim?</summary>
+                <p>
+                    Evet, kategori bölümünden iş birliği seçeneğini seçerek teklifinizi gönderebilirsiniz.
+                </p>
+            </details>
+
+            <details>
+                <summary>Telefonla hangi saatlerde ulaşabilirim?</summary>
+                <p>
+                    Hafta içi 08:00 - 20:00 ve cumartesi 09:00 - 16:00 saatleri arasında ulaşabilirsiniz.
+                </p>
+            </details>
+        </section>
+
+        <section>
+            <h2>Diğer Sayfalara Geçin</h2>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="randevu.html">Randevu</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Randevu İçin Hazır mısınız?</h2>
+            <p>
+                Doğrudan randevu oluşturmak istiyorsanız aşağıdaki bağlantıyı kullanabilirsiniz.
+            </p>
+            <a href="randevu.html">Randevu Sayfasına Git</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>© 2026 Nova Clinic - Tüm hakları saklıdır.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="doktorlar.html">Doktorlar</a></li>
+                <li><a href="randevu.html">Randevu</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
